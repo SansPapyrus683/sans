@@ -48,8 +48,10 @@ ln -S ~/Documents ~/OneDrive/Documents
 ln -S ~/Pictures ~/OneDrive/Pictures
 
 # these just sit in the home directory no real setup besides that
-cp kaltsit .gitconfig ~
-chmod +x ~/kaltsit
+cp .gitconfig ~
+mkdir -p ~/.local/bin
+cp kaltsit ~/.local/bin
+chmod +x ~/.local/bin/kaltsit
 
 echo "setting up omz"
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
